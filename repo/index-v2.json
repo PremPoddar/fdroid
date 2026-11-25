@@ -13,8 +13,8 @@
         "size": 52401
       }
     },
-    "address": "https://prempoddar.github.io/fdroid/repo",
-    "timestamp": 1793732484000,
+    "address": "https://prempoddar.is-a.dev/fdroid/repo",
+    "timestamp": 1795639275000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -61,7 +61,7 @@
         "lastUpdated": 1793729825000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/Campfire",
-        "webSite": "https://prempoddar.github.io/Campfire/",
+        "webSite": "https://prempoddar.is-a.dev/Campfire/",
         "featureGraphic": {
           "en-US": {
             "name": "/com.prempoddar.campfire/en-US/featureGraphic_TO48P1raWMNKUe76iDjL3wcSA6JNsnVrWm0h0N5Fp-M=.png",
@@ -191,7 +191,7 @@
         "lastUpdated": 1793729826000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/Duet",
-        "webSite": "https://prempoddar.github.io/Duet/",
+        "webSite": "https://prempoddar.is-a.dev/Duet/",
         "featureGraphic": {
           "en-US": {
             "name": "/com.prempoddar.duet/en-US/featureGraphic__ER0fEvz4HOR16Pa9cCmb8NrqzUJfDGgB206axGp32g=.png",
@@ -340,7 +340,7 @@
         "lastUpdated": 1793729826000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/LibreChat",
-        "webSite": "https://prempoddar.github.io/LibreChat/",
+        "webSite": "https://prempoddar.is-a.dev/LibreChat/",
         "featureGraphic": {
           "en-US": {
             "name": "/com.prempoddar.librechat/en-US/featureGraphic_HjILVAmKGvQL3KmwvIDwno4EJWPfcixW4GXSmhMhMqo=.png",
@@ -516,7 +516,7 @@
         "lastUpdated": 1793729826000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/Loadstone",
-        "webSite": "https://prempoddar.github.io/Loadstone/",
+        "webSite": "https://prempoddar.is-a.dev/Loadstone/",
         "featureGraphic": {
           "en-US": {
             "name": "/com.prempoddar.loadstone/en-US/featureGraphic_WsT_TUKh_jWcayWpxuGier4r-PnSh4G6zAhCCv_lq04=.png",
@@ -660,7 +660,7 @@
         "lastUpdated": 1793732126000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/OAF",
-        "webSite": "https://prempoddar.github.io/OAF/",
+        "webSite": "https://prempoddar.is-a.dev/OAF/",
         "featureGraphic": {
           "en-US": {
             "name": "/com.prempoddar.oaf/en-US/featureGraphic_9bSReFhrORGRdeN5Yi1MpOOAgXDEplwK2ZxsAOgUEnI=.png",
@@ -918,7 +918,7 @@
         "lastUpdated": 1793729827000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/Tune",
-        "webSite": "https://prempoddar.github.io/Tune/",
+        "webSite": "https://prempoddar.is-a.dev/Tune/",
         "featureGraphic": {
           "en-US": {
             "name": "/com.prempoddar.tune/en-US/featureGraphic_3XYRwZbGuC4FNcGH-HcyWEPmu72ad_EYlNmOsuyKEBk=.png",

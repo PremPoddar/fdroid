@@ -9,16 +9,16 @@ you can switch between this repo, GitHub and F-Droid without reinstalling.
 In **F-Droid**, **Droid-ify** or **Neo Store**, add this repo:
 
 ```
-https://prempoddar.github.io/fdroid/repo?fingerprint=B22CDB8846EA991100C5D8DD2CBB893AF2C51B72406210B94B9F8C9B539E8BF6
+https://prempoddar.is-a.dev/fdroid/repo?fingerprint=20F46BCD5B9E4B19110876DC32B192014D4BC8B87745EAC024C59055D8A25193
 ```
 
-Or open [prempoddar.github.io/fdroid/repo](https://prempoddar.github.io/fdroid/repo/) on your phone and
+Or open [prempoddar.is-a.dev/fdroid/repo](https://prempoddar.is-a.dev/fdroid/repo/) on your phone and
 scan or tap the link there.
 
 Repo fingerprint (SHA-256):
 
 ```
-B22CDB8846EA991100C5D8DD2CBB893AF2C51B72406210B94B9F8C9B539E8BF6
+20F46BCD5B9E4B19110876DC32B192014D4BC8B87745EAC024C59055D8A25193
 ```
 
 ## The apps

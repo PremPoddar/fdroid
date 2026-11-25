@@ -1,11 +1,11 @@
 {
   "repo": {
-    "timestamp": 1793732482000,
+    "timestamp": 1795639272000,
     "version": 20002,
     "name": "Prem Poddar's apps (archive)",
     "icon": "repo-icon.png",
     "description": "Older versions of the apps in Prem Poddar's repo.",
-    "address": "https://prempoddar.github.io/fdroid/archive"
+    "address": "https://prempoddar.is-a.dev/fdroid/archive"
   },
   "requests": {
     "install": [],

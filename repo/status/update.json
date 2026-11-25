@@ -15,25 +15,31 @@
   "apksigner": "/Users/prem/Library/Android/sdk/build-tools/36.1.0/apksigner",
   "archivePolicy0": [],
   "commandLine": [
-    "/private/tmp/claude-501/-Users-prem-Desktop-Android-Apps/c9f8420b-c06f-470c-8d8c-b770624c4302/scratchpad/venv/bin/fdroid update",
+    "/Users/prem/.local/bin/fdroid update",
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1793732487271,
+  "endTimestamp": 1795639277756,
   "failedBuilds": {},
   "fdroiddata": {
-    "commitId": "8069a4e27270a238b1d1cf577f61514b28dbfc96",
+    "commitId": "67fa3a45a8ccb25ad6fbef60425486461fcdd149",
     "isDirty": true,
     "modifiedFiles": [
+      ".gitignore",
+      "README.md",
       "archive/diff/1793729827000.json",
       "archive/diff/1793729864000.json",
       "archive/diff/1793729891000.json",
+      "archive/diff/1793732126000.json",
+      "archive/diff/1793732450000.json",
       "archive/entry.jar",
       "archive/entry.json",
       "archive/index-v1.jar",
       "archive/index-v1.json",
       "archive/index-v2.json",
+      "archive/index.html",
       "archive/index.jar",
+      "archive/index.png",
       "archive/index.xml",
       "metadata/com.prempoddar.campfire.yml",
       "metadata/com.prempoddar.duet.yml",
@@ -44,23 +50,30 @@
       "repo/diff/1793729840000.json",
       "repo/diff/1793729867000.json",
       "repo/diff/1793729893000.json",
+      "repo/diff/1793732129000.json",
+      "repo/diff/1793732452000.json",
       "repo/entry.jar",
       "repo/entry.json",
       "repo/index-v1.jar",
       "repo/index-v1.json",
       "repo/index-v2.json",
+      "repo/index.html",
       "repo/index.jar",
+      "repo/index.png",
       "repo/index.xml",
       "repo/status/running.json",
       "repo/status/update.json"
     ],
     "untrackedFiles": [
-      "archive/diff/1793732126000.json",
-      "repo/diff/1793732129000.json"
+      ".github/workflows/check-repo.yml",
+      "archive/diff/1795639061000.json",
+      "repo/diff/1795639064000.json",
+      "scripts/check-repo.sh",
+      "scripts/publish.sh"
     ]
   },
-  "jarsigner": "/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home/bin/jarsigner",
-  "keytool": "/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home/bin/keytool",
+  "jarsigner": "/Library/Java/JavaVirtualMachines/graalvm-jdk-25.0.3+9.1/Contents/Home/bin/jarsigner",
+  "keytool": "/Library/Java/JavaVirtualMachines/graalvm-jdk-25.0.3+9.1/Contents/Home/bin/keytool",
   "needsUpdate": [],
   "noPackages": [],
   "noUpdateCheck": [
@@ -72,17 +85,17 @@
     "com.prempoddar.tune"
   ],
   "stages": {
-    "archive_old_apks archive": 1793732482155,
-    "delete_disabled_builds": 1793732482154,
-    "index.make archive": 1793732482156,
-    "index.make repo": 1793732484797,
-    "prepare_apps archive": 1793732482156,
-    "prepare_apps repo": 1793732484746,
-    "process_apks": 1793732482154,
-    "read_added_date_from_all_apks": 1793732482155,
-    "remove_apks": 1793732482155,
-    "scan_repo_files": 1793732482155
+    "archive_old_apks archive": 1795639272583,
+    "delete_disabled_builds": 1795639272582,
+    "index.make archive": 1795639272584,
+    "index.make repo": 1795639275165,
+    "prepare_apps archive": 1795639272584,
+    "prepare_apps repo": 1795639275098,
+    "process_apks": 1795639272582,
+    "read_added_date_from_all_apks": 1795639272583,
+    "remove_apks": 1795639272583,
+    "scan_repo_files": 1795639272583
   },
-  "startTimestamp": 1793712682000,
+  "startTimestamp": 1795619472000,
   "subcommand": "update"
 }

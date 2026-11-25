@@ -1,4 +1,4 @@
-# The repo's signing key and its passwords never leave this Mac.
+# The signing key and its passwords live outside the repo; never commit them.
 config.yml
 keystore.p12
 *.p12

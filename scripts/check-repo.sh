@@ -27,26 +27,30 @@ done
 check_address() {
     url=$1
     expected=$2
-    json=$3
-    curl -fsSL --max-redirs 0 "$url/index-v1.json" -o "$json"
-    python3 - "$expected" "$json" <<'PY'
+    index=$3
+    json=$4
+    curl -fsSL --max-redirs 0 "$url/$index" -o "$json"
+    python3 - "$expected" "$json" "$index" <<'PY'
 import json
 import sys
 
-expected, path = sys.argv[1], sys.argv[2]
+expected, path, index = sys.argv[1], sys.argv[2], sys.argv[3]
 address = json.load(open(path)).get("repo", {}).get("address", "").rstrip("/")
 if address != expected.rstrip("/"):
-    sys.exit(f"index advertises {address!r}, expected {expected!r}")
+    sys.exit(f"{index} advertises {address!r}, expected {expected!r}")
 PY
 }
-check_address "$repo_url" "$canonical_repo" "$tmp/repo.json"
-check_address "$archive_url" "$canonical_archive" "$tmp/archive.json"
+check_address "$repo_url" "$canonical_repo" index-v1.json "$tmp/repo-v1.json"
+check_address "$repo_url" "$canonical_repo" index-v2.json "$tmp/repo-v2.json"
+check_address "$archive_url" "$canonical_archive" index-v1.json "$tmp/archive-v1.json"
+check_address "$archive_url" "$canonical_archive" index-v2.json "$tmp/archive-v2.json"
 
 # The live signing certificate must match the fingerprint in the README.
 curl -fsSL --max-redirs 0 "$repo_url/index-v1.jar" -o "$tmp/index.jar"
 actual=$(keytool -printcert -jarfile "$tmp/index.jar" | awk '/SHA256:/{print $2; exit}' | tr -d ':' | tr 'A-F' 'a-f')
-expected=$(grep -oE '[0-9A-Fa-f]{64}' README.md | head -n 1 | tr 'A-F' 'a-f')
+expected=$(grep -A5 'Repo fingerprint' README.md | grep -oE '[0-9A-Fa-f]{64}' | head -n 1 | tr 'A-F' 'a-f')
 [ -n "$actual" ] || fail "could not read the live signing certificate"
+[ -n "$expected" ] || fail "README has no fingerprint"
 [ "$actual" = "$expected" ] || fail "live fingerprint $actual does not match README $expected"
 
 # A github.io link in the docs sends users into the redirect that started this.

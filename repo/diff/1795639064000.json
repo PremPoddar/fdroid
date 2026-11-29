@@ -1,5 +1,99 @@
 {
   "repo": {
-    "timestamp": 1795639275000
+    "timestamp": 1795970179000
+  },
+  "packages": {
+    "com.prempoddar.oaf": {
+      "metadata": {
+        "lastUpdated": 1795970177000
+      },
+      "versions": {
+        "75bd4a744bdd20922d0eb2352a4aa9f36f8361d80ac266f31b97826541ad7c98": null,
+        "097fdb01934f659955b0b9280bfa22f359377c9ea8a995039fd047c995976bc8": {
+          "added": 1795970177000,
+          "file": {
+            "name": "/com.prempoddar.oaf_8.apk",
+            "sha256": "097fdb01934f659955b0b9280bfa22f359377c9ea8a995039fd047c995976bc8",
+            "size": 33153873
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.2.4",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Uses Google's ML Kit (through Google Play Services) to copy text out of photos, scan documents and remove backgrounds, and the UnRAR licence to open RAR files."
+            }
+          },
+          "whatsNew": {
+            "en-US": "• Markdown: the Edit/View buttons stay put, and lists, tables and images now render properly.\n• PDF: the three-dot menu no longer disappears by itself, and the reader has Single Page, Two Pages and Continuous Scroll layouts."
+          }
+        }
+      }
+    }
   }
 }

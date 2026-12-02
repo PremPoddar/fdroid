@@ -26,6 +26,9 @@ Builds:
   - versionName: 1.2.4
     versionCode: 8
     commit: v1.2.4
+  - versionName: 2.1.2
+    versionCode: 13
+    commit: v2.1.2
 
-CurrentVersion: 1.2.4
-CurrentVersionCode: 8
+CurrentVersion: 2.1.2
+CurrentVersionCode: 13

@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1795970179000,
+    "timestamp": 1796252543000,
     "version": 20002,
     "name": "Prem Poddar's apps",
     "icon": "repo-icon.png",
@@ -171,15 +171,15 @@
         "Multimedia"
       ],
       "changelog": "https://github.com/PremPoddar/OAF/releases",
-      "suggestedVersionName": "1.2.4",
-      "suggestedVersionCode": "8",
+      "suggestedVersionName": "2.1.2",
+      "suggestedVersionCode": "13",
       "issueTracker": "https://github.com/PremPoddar/OAF/issues",
       "license": "Apache-2.0",
       "sourceCode": "https://github.com/PremPoddar/OAF",
       "webSite": "https://prempoddar.is-a.dev/OAF/",
       "added": 1793729827000,
       "packageName": "com.prempoddar.oaf",
-      "lastUpdated": 1795970177000,
+      "lastUpdated": 1796252540000,
       "localized": {
         "en-US": {
           "description": "<p><b>OAF stands for Open Any File: it opens any file on your phone, and edits most of them.</b> PDFs, Word and Excel, slides, books, archives, pictures, music and video, in one quiet, fast app. Nothing is uploaded; it all happens on your phone.</p>\n<ul>\n<li><b>Documents:</b> read, annotate, fill and sign PDFs; edit Word and Excel; view slides.</li>\n<li><b>Books and text:</b> EPUB, Markdown and code with highlighting.</li>\n<li><b>Pictures:</b> crop, filters, drawing and text, blur faces, remove the background, copy text out of a photo; swipe between photos.</li>\n<li><b>Music and video</b> with a proper player, picture-in-picture and swipe between videos.</li>\n<li><b>Archives:</b> open and make zip, 7z and tar; open rar.</li>\n<li><b>A real file manager:</b> search inside documents, a 30-day bin, storage clean-up, previews, and network drives (SMB, SFTP, FTP, WebDAV).</li>\n<li><b>Apps:</b> share installed apps, even split ones, as one installable APK.</li>\n<li><b>Share over Wi-Fi</b> with a built-in FTP server.</li>\n</ul>\n",
@@ -197,7 +197,7 @@
             "8.png"
           ],
           "summary": "Open Any File: PDFs, Office, books, archives and media, and edit most of them",
-          "whatsNew": "\u2022 Markdown: the Edit/View buttons stay put, and lists, tables and images now render properly.\n\u2022 PDF: the three-dot menu no longer disappears by itself, and the reader has Single Page, Two Pages and Continuous Scroll layouts."
+          "whatsNew": "\u2022 Includes everything since 1.2.4: the new PDF engine, all the PDF tools in one place, network drives, and OAF's own file picker.\n\u2022 Network uploads to SMB, SFTP, FTP and WebDAV no longer crash after saving.\n\u2022 Files picked from other apps open in place, including percent-encoded names.\n\u2022 PDF passwords can be set or removed on the file itself or on a named copy.\n\u2022 Search shows results as it finds them, and the file picker can search folders.\n\u2022 Word tables with pictures render, and compress shows a"
         }
       }
     },
@@ -555,21 +555,18 @@
     ],
     "com.prempoddar.oaf": [
       {
-        "added": 1793732126000,
-        "apkName": "com.prempoddar.oaf_7.apk",
-        "hash": "d2998f37ddd6bc5c6a602316cae77592a22134083f426a6997cf6905f1d6b5f6",
+        "added": 1796252540000,
+        "apkName": "com.prempoddar.oaf_13.apk",
+        "hash": "189c18302d011e8934874cc30c33e0e88e3571c59c1d01c848b8261ce6dc125a",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
+          "arm64-v8a"
         ],
         "packageName": "com.prempoddar.oaf",
-        "sig": "b3c78b0471790175b40297aba176513e",
-        "signer": "ba488cdf56e8f2d4fe5a0b9ffcb6c621946620e389241001943c8e09509dc5cf",
-        "size": 33153873,
+        "sig": "46f2ed5c54a11db865de6c9fc98951dc",
+        "signer": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20",
+        "size": 69088543,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -633,8 +630,8 @@
             null
           ]
         ],
-        "versionCode": 7,
-        "versionName": "1.2.3"
+        "versionCode": 13,
+        "versionName": "2.1.2"
       },
       {
         "added": 1795970177000,

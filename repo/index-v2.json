@@ -14,7 +14,7 @@
       }
     },
     "address": "https://prempoddar.is-a.dev/fdroid/repo",
-    "timestamp": 1795970179000,
+    "timestamp": 1796252543000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -657,7 +657,7 @@
         ],
         "changelog": "https://github.com/PremPoddar/OAF/releases",
         "issueTracker": "https://github.com/PremPoddar/OAF/issues",
-        "lastUpdated": 1795970177000,
+        "lastUpdated": 1796252540000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/OAF",
         "webSite": "https://prempoddar.is-a.dev/OAF/",
@@ -733,32 +733,29 @@
             "size": 19652
           }
         },
-        "preferredSigner": "ba488cdf56e8f2d4fe5a0b9ffcb6c621946620e389241001943c8e09509dc5cf"
+        "preferredSigner": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
       },
       "versions": {
-        "d2998f37ddd6bc5c6a602316cae77592a22134083f426a6997cf6905f1d6b5f6": {
-          "added": 1793732126000,
+        "189c18302d011e8934874cc30c33e0e88e3571c59c1d01c848b8261ce6dc125a": {
+          "added": 1796252540000,
           "file": {
-            "name": "/com.prempoddar.oaf_7.apk",
-            "sha256": "d2998f37ddd6bc5c6a602316cae77592a22134083f426a6997cf6905f1d6b5f6",
-            "size": 33153873
+            "name": "/com.prempoddar.oaf_13.apk",
+            "sha256": "189c18302d011e8934874cc30c33e0e88e3571c59c1d01c848b8261ce6dc125a",
+            "size": 69088543
           },
           "manifest": {
             "nativecode": [
-              "arm64-v8a",
-              "armeabi-v7a",
-              "x86",
-              "x86_64"
+              "arm64-v8a"
             ],
-            "versionName": "1.2.3",
-            "versionCode": 7,
+            "versionName": "2.1.2",
+            "versionCode": 13,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 36
             },
             "signer": {
               "sha256": [
-                "ba488cdf56e8f2d4fe5a0b9ffcb6c621946620e389241001943c8e09509dc5cf"
+                "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
               ]
             },
             "usesPermission": [
@@ -817,7 +814,7 @@
             }
           },
           "whatsNew": {
-            "en-US": "• Open Any File: that's what OAF stands for, and the app now says so on the home screen and in About.\n"
+            "en-US": "• Includes everything since 1.2.4: the new PDF engine, all the PDF tools in one place, network drives, and OAF's own file picker.\n• Network uploads to SMB, SFTP, FTP and WebDAV no longer crash after saving.\n• Files picked from other apps open in place, including percent-encoded names.\n• PDF passwords can be set or removed on the file itself or on a named copy.\n• Search shows results as it finds them, and the file picker can search folders.\n• Word tables with pictures render, and compress shows a"
           }
         },
         "097fdb01934f659955b0b9280bfa22f359377c9ea8a995039fd047c995976bc8": {

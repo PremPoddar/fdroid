@@ -19,17 +19,16 @@
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1796252546423,
+  "endTimestamp": 1796307976036,
   "failedBuilds": {},
   "fdroiddata": {
-    "commitId": "0523078b1e7709f5e2995ec8abfa42cd1fdf8fa3",
+    "commitId": "e114e9b0f83a4e63132ba29cdb3bbae08c01dad0",
     "isDirty": true,
     "modifiedFiles": [
       "metadata/com.prempoddar.oaf.yml"
     ],
     "untrackedFiles": [
-      "metadata/com.prempoddar.oaf/en-US/changelogs/13.txt",
-      "repo/com.prempoddar.oaf_13.apk"
+      "repo/com.prempoddar.oaf_14.apk"
     ]
   },
   "jarsigner": "/Library/Java/JavaVirtualMachines/graalvm-jdk-25.0.3+9.1/Contents/Home/bin/jarsigner",
@@ -45,17 +44,17 @@
     "com.prempoddar.tune"
   ],
   "stages": {
-    "archive_old_apks archive": 1796252540640,
-    "delete_disabled_builds": 1796252539874,
-    "index.make archive": 1796252540641,
-    "index.make repo": 1796252543516,
-    "prepare_apps archive": 1796252540640,
-    "prepare_apps repo": 1796252543464,
-    "process_apks": 1796252539875,
-    "read_added_date_from_all_apks": 1796252540639,
-    "remove_apks": 1796252540639,
-    "scan_repo_files": 1796252540638
+    "archive_old_apks archive": 1796307216323,
+    "delete_disabled_builds": 1796307215659,
+    "index.make archive": 1796307216324,
+    "index.make repo": 1796307219014,
+    "prepare_apps archive": 1796307216323,
+    "prepare_apps repo": 1796307218958,
+    "process_apks": 1796307215660,
+    "read_added_date_from_all_apks": 1796307216322,
+    "remove_apks": 1796307216322,
+    "scan_repo_files": 1796307216321
   },
-  "startTimestamp": 1796232739000,
+  "startTimestamp": 1796287415000,
   "subcommand": "update"
 }

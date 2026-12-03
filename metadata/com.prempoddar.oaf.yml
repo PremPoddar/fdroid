@@ -38,6 +38,9 @@ Builds:
   - versionName: 2.1.5
     versionCode: 16
     commit: v2.1.5
+  - versionName: 2.1.6
+    versionCode: 17
+    commit: v2.1.6
 
-CurrentVersion: 2.1.5
-CurrentVersionCode: 16
+CurrentVersion: 2.1.6
+CurrentVersionCode: 17

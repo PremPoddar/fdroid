@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796323358000,
+    "timestamp": 1796326447000,
     "version": 20002,
     "name": "Prem Poddar's apps (archive)",
     "icon": "repo-icon.png",
@@ -25,15 +25,15 @@
         "Multimedia"
       ],
       "changelog": "https://github.com/PremPoddar/OAF/releases",
-      "suggestedVersionName": "2.1.4",
-      "suggestedVersionCode": "15",
+      "suggestedVersionName": "2.1.5",
+      "suggestedVersionCode": "16",
       "issueTracker": "https://github.com/PremPoddar/OAF/issues",
       "license": "Apache-2.0",
       "sourceCode": "https://github.com/PremPoddar/OAF",
       "webSite": "https://prempoddar.is-a.dev/OAF/",
       "added": 1793729827000,
       "packageName": "com.prempoddar.oaf",
-      "lastUpdated": 1796323358000,
+      "lastUpdated": 1796326447000,
       "localized": {
         "en-US": {
           "name": "OAF"
@@ -206,6 +206,85 @@
         ],
         "versionCode": 6,
         "versionName": "1.2.2"
+      },
+      {
+        "added": 1796307216000,
+        "apkName": "com.prempoddar.oaf_14.apk",
+        "hash": "ba2e120b2172ebebaaf31046a6eb80ea9eea290bcb442eb8cc55fb82cc447ff2",
+        "hashType": "sha256",
+        "minSdkVersion": 29,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "com.prempoddar.oaf",
+        "sig": "46f2ed5c54a11db865de6c9fc98951dc",
+        "signer": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20",
+        "size": 69072159,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 14,
+        "versionName": "2.1.3"
       },
       {
         "added": 1796252540000,

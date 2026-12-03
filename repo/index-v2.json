@@ -14,7 +14,7 @@
       }
     },
     "address": "https://prempoddar.is-a.dev/fdroid/repo",
-    "timestamp": 1796323361000,
+    "timestamp": 1796326449000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -657,7 +657,7 @@
         ],
         "changelog": "https://github.com/PremPoddar/OAF/releases",
         "issueTracker": "https://github.com/PremPoddar/OAF/issues",
-        "lastUpdated": 1796323358000,
+        "lastUpdated": 1796326447000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/OAF",
         "webSite": "https://prempoddar.is-a.dev/OAF/",
@@ -736,19 +736,19 @@
         "preferredSigner": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
       },
       "versions": {
-        "20b1ac4eea750700ce1ff20ec0c2ea85795cbf00753d3d91d38504e078ec09d0": {
-          "added": 1796323358000,
+        "78b32b0ad6726492456248ad9aafa858900b148ae71011ddc87936808c323e08": {
+          "added": 1796326447000,
           "file": {
-            "name": "/com.prempoddar.oaf_15.apk",
-            "sha256": "20b1ac4eea750700ce1ff20ec0c2ea85795cbf00753d3d91d38504e078ec09d0",
-            "size": 69088539
+            "name": "/com.prempoddar.oaf_16.apk",
+            "sha256": "78b32b0ad6726492456248ad9aafa858900b148ae71011ddc87936808c323e08",
+            "size": 69088543
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "2.1.4",
-            "versionCode": 15,
+            "versionName": "2.1.5",
+            "versionCode": 16,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 36
@@ -814,19 +814,19 @@
             }
           }
         },
-        "ba2e120b2172ebebaaf31046a6eb80ea9eea290bcb442eb8cc55fb82cc447ff2": {
-          "added": 1796307216000,
+        "20b1ac4eea750700ce1ff20ec0c2ea85795cbf00753d3d91d38504e078ec09d0": {
+          "added": 1796323358000,
           "file": {
-            "name": "/com.prempoddar.oaf_14.apk",
-            "sha256": "ba2e120b2172ebebaaf31046a6eb80ea9eea290bcb442eb8cc55fb82cc447ff2",
-            "size": 69072159
+            "name": "/com.prempoddar.oaf_15.apk",
+            "sha256": "20b1ac4eea750700ce1ff20ec0c2ea85795cbf00753d3d91d38504e078ec09d0",
+            "size": 69088539
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "2.1.3",
-            "versionCode": 14,
+            "versionName": "2.1.4",
+            "versionCode": 15,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 36

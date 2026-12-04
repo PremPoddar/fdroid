@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796390654000,
+    "timestamp": 1796397228000,
     "version": 20002,
     "name": "Prem Poddar's apps",
     "icon": "repo-icon.png",
@@ -171,15 +171,15 @@
         "Multimedia"
       ],
       "changelog": "https://github.com/PremPoddar/OAF/releases",
-      "suggestedVersionName": "2.1.8",
-      "suggestedVersionCode": "19",
+      "suggestedVersionName": "2.1.9",
+      "suggestedVersionCode": "20",
       "issueTracker": "https://github.com/PremPoddar/OAF/issues",
       "license": "Apache-2.0",
       "sourceCode": "https://github.com/PremPoddar/OAF",
       "webSite": "https://prempoddar.is-a.dev/OAF/",
       "added": 1793729827000,
       "packageName": "com.prempoddar.oaf",
-      "lastUpdated": 1796390651000,
+      "lastUpdated": 1796397225000,
       "localized": {
         "en-US": {
           "description": "<p><b>OAF stands for Open Any File: it opens any file on your phone, and edits most of them.</b> PDFs, Word and Excel, slides, books, archives, pictures, music and video, in one quiet, fast app. Nothing is uploaded; it all happens on your phone.</p>\n<ul>\n<li><b>Documents:</b> read, annotate, fill and sign PDFs; edit Word and Excel; view slides.</li>\n<li><b>Books and text:</b> EPUB, Markdown and code with highlighting.</li>\n<li><b>Pictures:</b> crop, filters, drawing and text, blur faces, remove the background, copy text out of a photo; swipe between photos.</li>\n<li><b>Music and video</b> with a proper player, picture-in-picture and swipe between videos.</li>\n<li><b>Archives:</b> open and make zip, 7z and tar; open rar.</li>\n<li><b>A real file manager:</b> search inside documents, a 30-day bin, storage clean-up, previews, and network drives (SMB, SFTP, FTP, WebDAV).</li>\n<li><b>Apps:</b> share installed apps, even split ones, as one installable APK.</li>\n<li><b>Share over Wi-Fi</b> with a built-in FTP server.</li>\n</ul>\n",
@@ -196,7 +196,8 @@
             "7.png",
             "8.png"
           ],
-          "summary": "Open Any File: PDFs, Office, books, archives and media, and edit most of them"
+          "summary": "Open Any File: PDFs, Office, books, archives and media, and edit most of them",
+          "whatsNew": "\u2022 Folder and file icons no longer sit on a tinted square in lists and grids.\n\u2022 TXT, Markdown, JSON, XML, YAML and code files show a page preview of their first lines.\n\u2022 Text previews now load on Android 10 to 12 as well.\n"
         }
       }
     },
@@ -554,6 +555,85 @@
     ],
     "com.prempoddar.oaf": [
       {
+        "added": 1796397225000,
+        "apkName": "com.prempoddar.oaf_20.apk",
+        "hash": "566494a1fe3628548903b003cf2c90bf42791c170e3de4dbbd0e6433d61bd61a",
+        "hashType": "sha256",
+        "minSdkVersion": 29,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "com.prempoddar.oaf",
+        "sig": "46f2ed5c54a11db865de6c9fc98951dc",
+        "signer": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20",
+        "size": 69121311,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 20,
+        "versionName": "2.1.9"
+      },
+      {
         "added": 1796390651000,
         "apkName": "com.prempoddar.oaf_19.apk",
         "hash": "aed98423df8b2d09f1fcb180b58158e7394630e0b124f667f71f1b2f8caac230",
@@ -631,85 +711,6 @@
         ],
         "versionCode": 19,
         "versionName": "2.1.8"
-      },
-      {
-        "added": 1796333009000,
-        "apkName": "com.prempoddar.oaf_18.apk",
-        "hash": "f9c91f74ba0d50de275c5561ca13546094cc3f233150e79fe6c4827f53498586",
-        "hashType": "sha256",
-        "minSdkVersion": 29,
-        "nativecode": [
-          "arm64-v8a"
-        ],
-        "packageName": "com.prempoddar.oaf",
-        "sig": "46f2ed5c54a11db865de6c9fc98951dc",
-        "signer": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20",
-        "size": 69088543,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.MANAGE_EXTERNAL_STORAGE",
-            null
-          ],
-          [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            32
-          ],
-          [
-            "android.permission.WRITE_EXTERNAL_STORAGE",
-            29
-          ],
-          [
-            "android.permission.QUERY_ALL_PACKAGES",
-            null
-          ],
-          [
-            "android.permission.REQUEST_DELETE_PACKAGES",
-            null
-          ],
-          [
-            "android.permission.REQUEST_INSTALL_PACKAGES",
-            null
-          ],
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
-            null
-          ],
-          [
-            "android.permission.POST_NOTIFICATIONS",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.ACCESS_WIFI_STATE",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 18,
-        "versionName": "2.1.7"
       }
     ],
     "com.prempoddar.tune": [

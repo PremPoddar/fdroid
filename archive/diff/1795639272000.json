@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796390651000,
+    "timestamp": 1796397225000,
     "categories": {
       "Multimedia": {
         "name": {
@@ -30,7 +30,7 @@
         ],
         "changelog": "https://github.com/PremPoddar/OAF/releases",
         "issueTracker": "https://github.com/PremPoddar/OAF/issues",
-        "lastUpdated": 1796390651000,
+        "lastUpdated": 1796397225000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/PremPoddar/OAF",
         "webSite": "https://prempoddar.is-a.dev/OAF/",
@@ -147,6 +147,84 @@
             "signer": {
               "sha256": [
                 "ba488cdf56e8f2d4fe5a0b9ffcb6c621946620e389241001943c8e09509dc5cf"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Uses Google's ML Kit (through Google Play Services) to copy text out of photos, scan documents and remove backgrounds, and the UnRAR licence to open RAR files."
+            }
+          }
+        },
+        "f9c91f74ba0d50de275c5561ca13546094cc3f233150e79fe6c4827f53498586": {
+          "added": 1796333009000,
+          "file": {
+            "name": "/com.prempoddar.oaf_18.apk",
+            "sha256": "f9c91f74ba0d50de275c5561ca13546094cc3f233150e79fe6c4827f53498586",
+            "size": 69088543
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "2.1.7",
+            "versionCode": 18,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
               ]
             },
             "usesPermission": [

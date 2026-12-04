@@ -1,0 +1,2 @@
+• Folder icons now match the size of file icons and previews in lists and grids.
+• Folders use a cleaner, macOS-style icon that follows your accent colour.

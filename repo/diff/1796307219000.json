@@ -1,28 +1,28 @@
 {
   "repo": {
-    "timestamp": 1796333011000
+    "timestamp": 1796390654000
   },
   "packages": {
     "com.prempoddar.oaf": {
       "metadata": {
-        "lastUpdated": 1796333009000
+        "lastUpdated": 1796390651000
       },
       "versions": {
         "ba2e120b2172ebebaaf31046a6eb80ea9eea290bcb442eb8cc55fb82cc447ff2": null,
         "189c18302d011e8934874cc30c33e0e88e3571c59c1d01c848b8261ce6dc125a": null,
-        "f9c91f74ba0d50de275c5561ca13546094cc3f233150e79fe6c4827f53498586": {
-          "added": 1796333009000,
+        "aed98423df8b2d09f1fcb180b58158e7394630e0b124f667f71f1b2f8caac230": {
+          "added": 1796390651000,
           "file": {
-            "name": "/com.prempoddar.oaf_18.apk",
-            "sha256": "f9c91f74ba0d50de275c5561ca13546094cc3f233150e79fe6c4827f53498586",
-            "size": 69088543
+            "name": "/com.prempoddar.oaf_19.apk",
+            "sha256": "aed98423df8b2d09f1fcb180b58158e7394630e0b124f667f71f1b2f8caac230",
+            "size": 69121311
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "2.1.7",
-            "versionCode": 18,
+            "versionName": "2.1.8",
+            "versionCode": 19,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 36
@@ -88,19 +88,19 @@
             }
           }
         },
-        "b1bbfb57333f2264e0d790b479dfdb8c62bbcd673d822cab95ab5dd2f27c1711": {
-          "added": 1796329583000,
+        "f9c91f74ba0d50de275c5561ca13546094cc3f233150e79fe6c4827f53498586": {
+          "added": 1796333009000,
           "file": {
-            "name": "/com.prempoddar.oaf_17.apk",
-            "sha256": "b1bbfb57333f2264e0d790b479dfdb8c62bbcd673d822cab95ab5dd2f27c1711",
-            "size": 69088539
+            "name": "/com.prempoddar.oaf_18.apk",
+            "sha256": "f9c91f74ba0d50de275c5561ca13546094cc3f233150e79fe6c4827f53498586",
+            "size": 69088543
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "2.1.6",
-            "versionCode": 17,
+            "versionName": "2.1.7",
+            "versionCode": 18,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 36

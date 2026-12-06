@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796561349000
+    "timestamp": 1796562697000
   },
   "packages": {
     "com.prempoddar.oaf": {
@@ -10,11 +10,11 @@
       "versions": {
         "b1bbfb57333f2264e0d790b479dfdb8c62bbcd673d822cab95ab5dd2f27c1711": null,
         "78b32b0ad6726492456248ad9aafa858900b148ae71011ddc87936808c323e08": null,
-        "025ad7163d221ea8fef9eb3e8a09cddea8b909efd0ddae3f71eca6604963c390": {
+        "c096c608e568ef78c367aeb58ba1cc05de864054af71f7724972e64b715c7f94": {
           "added": 1796561346000,
           "file": {
             "name": "/com.prempoddar.oaf_22.apk",
-            "sha256": "025ad7163d221ea8fef9eb3e8a09cddea8b909efd0ddae3f71eca6604963c390",
+            "sha256": "c096c608e568ef78c367aeb58ba1cc05de864054af71f7724972e64b715c7f94",
             "size": 69121307
           },
           "manifest": {

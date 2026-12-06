@@ -56,6 +56,9 @@ Builds:
   - versionName: 2.1.11
     versionCode: 22
     commit: v2.1.11
+  - versionName: 2.2.0
+    versionCode: 23
+    commit: v2.2.0
 
-CurrentVersion: 2.1.11
-CurrentVersionCode: 22
+CurrentVersion: 2.2.0
+CurrentVersionCode: 23

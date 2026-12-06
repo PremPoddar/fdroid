@@ -14,7 +14,7 @@
       }
     },
     "address": "https://prempoddar.is-a.dev/fdroid/repo",
-    "timestamp": 1796571977000,
+    "timestamp": 1796580328000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -736,11 +736,11 @@
         "preferredSigner": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
       },
       "versions": {
-        "fbfebdd913d7256d92d531a095a26d5c5a254791737e29f7234a2da8f322697b": {
+        "998711e93000527e2d8944cbc3f4d26bdab68fdfe3724991f6c250e48953b5ae": {
           "added": 1796571975000,
           "file": {
             "name": "/com.prempoddar.oaf_23.apk",
-            "sha256": "fbfebdd913d7256d92d531a095a26d5c5a254791737e29f7234a2da8f322697b",
+            "sha256": "998711e93000527e2d8944cbc3f4d26bdab68fdfe3724991f6c250e48953b5ae",
             "size": 69121307
           },
           "manifest": {

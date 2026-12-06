@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796571977000,
+    "timestamp": 1796580328000,
     "version": 20002,
     "name": "Prem Poddar's apps",
     "icon": "repo-icon.png",
@@ -557,7 +557,7 @@
       {
         "added": 1796571975000,
         "apkName": "com.prempoddar.oaf_23.apk",
-        "hash": "fbfebdd913d7256d92d531a095a26d5c5a254791737e29f7234a2da8f322697b",
+        "hash": "998711e93000527e2d8944cbc3f4d26bdab68fdfe3724991f6c250e48953b5ae",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "nativecode": [

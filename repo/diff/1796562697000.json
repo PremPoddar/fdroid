@@ -1,14 +1,93 @@
 {
   "repo": {
-    "timestamp": 1796580328000
+    "timestamp": 1796583854000
   },
   "packages": {
     "com.prempoddar.oaf": {
       "metadata": {
-        "lastUpdated": 1796571975000
+        "lastUpdated": 1796583851000
       },
       "versions": {
+        "c096c608e568ef78c367aeb58ba1cc05de864054af71f7724972e64b715c7f94": null,
         "c090722fb0e1876a80f07d21bfaf544cf8ca11a85d650d47f0e3e7e8dd2bbf3b": null,
+        "0331d1979e733ccbbdea80a4149171378b2f8964a0dd5f02f34c740fe0efb7ef": {
+          "added": 1796583851000,
+          "file": {
+            "name": "/com.prempoddar.oaf_24.apk",
+            "sha256": "0331d1979e733ccbbdea80a4149171378b2f8964a0dd5f02f34c740fe0efb7ef",
+            "size": 69137695
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "2.3.0",
+            "versionCode": 24,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Uses Google's ML Kit (through Google Play Services) to copy text out of photos, scan documents and remove backgrounds, and the UnRAR licence to open RAR files."
+            }
+          }
+        },
         "998711e93000527e2d8944cbc3f4d26bdab68fdfe3724991f6c250e48953b5ae": {
           "added": 1796571975000,
           "file": {

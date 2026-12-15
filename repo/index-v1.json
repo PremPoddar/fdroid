@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796583854000,
+    "timestamp": 1797351011000,
     "version": 20002,
     "name": "Prem Poddar's apps",
     "icon": "repo-icon.png",
@@ -171,15 +171,15 @@
         "Multimedia"
       ],
       "changelog": "https://github.com/PremPoddar/OAF/releases",
-      "suggestedVersionName": "2.3.0",
-      "suggestedVersionCode": "24",
+      "suggestedVersionName": "3.2.0",
+      "suggestedVersionCode": "27",
       "issueTracker": "https://github.com/PremPoddar/OAF/issues",
       "license": "Apache-2.0",
       "sourceCode": "https://github.com/PremPoddar/OAF",
       "webSite": "https://prempoddar.is-a.dev/OAF/",
       "added": 1793729827000,
       "packageName": "com.prempoddar.oaf",
-      "lastUpdated": 1796583851000,
+      "lastUpdated": 1797351008000,
       "localized": {
         "en-US": {
           "description": "<p><b>OAF stands for Open Any File: it opens any file on your phone, and edits most of them.</b> PDFs, Word and Excel, slides, books, archives, pictures, music and video, in one quiet, fast app. Nothing is uploaded; it all happens on your phone.</p>\n<ul>\n<li><b>Documents:</b> read, annotate, fill and sign PDFs; edit Word and Excel; view slides.</li>\n<li><b>Books and text:</b> EPUB, Markdown and code with highlighting.</li>\n<li><b>Pictures:</b> crop, filters, drawing and text, blur faces, remove the background, copy text out of a photo; swipe between photos.</li>\n<li><b>Music and video</b> with a proper player, picture-in-picture and swipe between videos.</li>\n<li><b>Archives:</b> open and make zip, 7z and tar; open rar.</li>\n<li><b>A real file manager:</b> search inside documents, a 30-day bin, storage clean-up, previews, and network drives (SMB, SFTP, FTP, WebDAV).</li>\n<li><b>Apps:</b> share installed apps, even split ones, as one installable APK.</li>\n<li><b>Share over Wi-Fi</b> with a built-in FTP server.</li>\n</ul>\n",
@@ -554,9 +554,9 @@
     ],
     "com.prempoddar.oaf": [
       {
-        "added": 1796583851000,
-        "apkName": "com.prempoddar.oaf_24.apk",
-        "hash": "0331d1979e733ccbbdea80a4149171378b2f8964a0dd5f02f34c740fe0efb7ef",
+        "added": 1797351008000,
+        "apkName": "com.prempoddar.oaf_27.apk",
+        "hash": "0bcc314e4649f0a165b3c7dd468fa50e732e1240a09e29bf36c69a604115652b",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "nativecode": [
@@ -565,7 +565,7 @@
         "packageName": "com.prempoddar.oaf",
         "sig": "46f2ed5c54a11db865de6c9fc98951dc",
         "signer": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20",
-        "size": 69137695,
+        "size": 69222739,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -629,13 +629,13 @@
             null
           ]
         ],
-        "versionCode": 24,
-        "versionName": "2.3.0"
+        "versionCode": 27,
+        "versionName": "3.2.0"
       },
       {
-        "added": 1796571975000,
-        "apkName": "com.prempoddar.oaf_23.apk",
-        "hash": "998711e93000527e2d8944cbc3f4d26bdab68fdfe3724991f6c250e48953b5ae",
+        "added": 1797351008000,
+        "apkName": "com.prempoddar.oaf_26.apk",
+        "hash": "f867e756e34c77da742a19d76c1694548aa64e4fab2fc3f9773330275c7d36fe",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "nativecode": [
@@ -644,7 +644,7 @@
         "packageName": "com.prempoddar.oaf",
         "sig": "46f2ed5c54a11db865de6c9fc98951dc",
         "signer": "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20",
-        "size": 69121307,
+        "size": 69154079,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -708,8 +708,8 @@
             null
           ]
         ],
-        "versionCode": 23,
-        "versionName": "2.2.0"
+        "versionCode": 26,
+        "versionName": "3.1.0"
       }
     ],
     "com.prempoddar.tune": [

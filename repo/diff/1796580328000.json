@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797369520000
+    "timestamp": 1797371905000
   },
   "packages": {
     "com.prempoddar.oaf": {
@@ -86,6 +86,9 @@
             "NonFreeDep": {
               "en-US": "Uses Google's ML Kit (through Google Play Services) to copy text out of photos, scan documents and remove backgrounds, and the UnRAR licence to open RAR files."
             }
+          },
+          "whatsNew": {
+            "en-US": "• A rebuilt image editor: undo, redo, hold to compare and save in one bar, with a compact tool dock that keeps the picture large.\n• Edit a picture's date, time, location and caption, or copy the date, time and location from another image or video.\n• Details are saved in JPEG, PNG and WebP copies. Invalid coordinates stop the save with a clear message.\n• A clearer save sheet with format, size limit, quality and keep original details.\n• An App website link in About.\n"
           }
         },
         "0bcc314e4649f0a165b3c7dd468fa50e732e1240a09e29bf36c69a604115652b": {
@@ -164,6 +167,9 @@
             "NonFreeDep": {
               "en-US": "Uses Google's ML Kit (through Google Play Services) to copy text out of photos, scan documents and remove backgrounds, and the UnRAR licence to open RAR files."
             }
+          },
+          "whatsNew": {
+            "en-US": "• Resume where you left off in PDFs, Word documents, spreadsheets, slides and text files.\n• Read aloud for text files, ebooks, PDFs and Word documents.\n• Wi-Fi Share shows a QR code for the FTP address.\n• Search filters for type, date and size, plus recent searches.\n• Launcher shortcuts for Scan document, Search files and Recents.\n• Keep screen on option in Settings under Look.\n"
           }
         }
       }

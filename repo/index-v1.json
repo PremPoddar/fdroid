@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797369520000,
+    "timestamp": 1797371905000,
     "version": 20002,
     "name": "Prem Poddar's apps",
     "icon": "repo-icon.png",
@@ -196,7 +196,8 @@
             "7.png",
             "8.png"
           ],
-          "summary": "Open Any File: PDFs, Office, books, archives and media, and edit most of them"
+          "summary": "Open Any File: PDFs, Office, books, archives and media, and edit most of them",
+          "whatsNew": "\u2022 A rebuilt image editor: undo, redo, hold to compare and save in one bar, with a compact tool dock that keeps the picture large.\n\u2022 Edit a picture's date, time, location and caption, or copy the date, time and location from another image or video.\n\u2022 Details are saved in JPEG, PNG and WebP copies. Invalid coordinates stop the save with a clear message.\n\u2022 A clearer save sheet with format, size limit, quality and keep original details.\n\u2022 An App website link in About.\n"
         }
       }
     },

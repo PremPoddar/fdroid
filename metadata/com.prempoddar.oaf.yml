@@ -68,6 +68,9 @@ Builds:
   - versionName: 3.2.0
     versionCode: 27
     commit: v3.2.0
+  - versionName: 3.3.0
+    versionCode: 28
+    commit: v3.3.0
 
-CurrentVersion: 3.2.0
-CurrentVersionCode: 27
+CurrentVersion: 3.3.0
+CurrentVersionCode: 28

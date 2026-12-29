@@ -1,15 +1,96 @@
 {
   "repo": {
-    "timestamp": 1798546955000
+    "timestamp": 1798573007000
   },
   "packages": {
     "com.prempoddar.oaf": {
       "metadata": {
-        "lastUpdated": 1798545903000
+        "lastUpdated": 1798573004000
       },
       "versions": {
         "025ad7163d221ea8fef9eb3e8a09cddea8b909efd0ddae3f71eca6604963c390": null,
         "c090722fb0e1876a80f07d21bfaf544cf8ca11a85d650d47f0e3e7e8dd2bbf3b": null,
+        "1b0d5b8f496c392c268dc1256c623dfcdbacd078a272e805fb31342caec65888": {
+          "added": 1798573004000,
+          "file": {
+            "name": "/com.prempoddar.oaf_30.apk",
+            "sha256": "1b0d5b8f496c392c268dc1256c623dfcdbacd078a272e805fb31342caec65888",
+            "size": 69353811
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "5.0.0",
+            "versionCode": 30,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "en-US": "Uses Google's ML Kit (through Google Play Services) to copy text out of photos, scan documents and remove backgrounds, and the UnRAR licence to open RAR files."
+            }
+          },
+          "whatsNew": {
+            "en-US": "• Bin and Storage have a new layout with previews and clearer clean-up cards.\n• Archives, folders and Bin show real previews instead of type labels.\n• HTML opens as a web page with its own theme; each file type shows only its own modes.\n• Menus have icons everywhere and labels without stray dots; the editor bar is rebuilt.\n• Folder changes fade quickly and search filter chips fit on one row.\n• Spacing remembers grid and list separately; accent names return and Restore defaults joins Settings.\n• "
+          }
+        },
         "c04e3bee7f88fb1ffc673e9b053031887a45db58c16349bc458ed88f2a0789cd": {
           "added": 1798545903000,
           "file": {
@@ -89,87 +170,6 @@
           },
           "whatsNew": {
             "en-US": "• Picture editor asks before discarding changes on Back or Close; Hold to compare is a tap toggle.\n• Bin deletes ask first, and Restore says where the file went.\n• Clean-up skips standard folders and shows a checklist before removing empty ones.\n• Wi-Fi sharing needs notifications, labels addresses and shows a banner on Home.\n• Broken files show a clear error with Open with another app.\n• Batch join uses one picture at a time; inside-file search shows progress and can stop.\n"
-          }
-        },
-        "6deb67456799fc3817ece6fa0363f660d08aa91cdb86bdb304cb675fda630593": {
-          "added": 1797369517000,
-          "file": {
-            "name": "/com.prempoddar.oaf_28.apk",
-            "sha256": "6deb67456799fc3817ece6fa0363f660d08aa91cdb86bdb304cb675fda630593",
-            "size": 69271887
-          },
-          "manifest": {
-            "nativecode": [
-              "arm64-v8a"
-            ],
-            "versionName": "3.3.0",
-            "versionCode": 28,
-            "usesSdk": {
-              "minSdkVersion": 29,
-              "targetSdkVersion": 36
-            },
-            "signer": {
-              "sha256": [
-                "bac2d07e2ef13387ac5a536cf74f1752f09fcea4c39051d1502e57b071701b20"
-              ]
-            },
-            "usesPermission": [
-              {
-                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
-              },
-              {
-                "name": "android.permission.READ_EXTERNAL_STORAGE",
-                "maxSdkVersion": 32
-              },
-              {
-                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
-                "maxSdkVersion": 29
-              },
-              {
-                "name": "android.permission.QUERY_ALL_PACKAGES"
-              },
-              {
-                "name": "android.permission.REQUEST_DELETE_PACKAGES"
-              },
-              {
-                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
-              },
-              {
-                "name": "android.permission.INTERNET"
-              },
-              {
-                "name": "android.permission.FOREGROUND_SERVICE"
-              },
-              {
-                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
-              },
-              {
-                "name": "android.permission.POST_NOTIFICATIONS"
-              },
-              {
-                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
-              },
-              {
-                "name": "android.permission.WAKE_LOCK"
-              },
-              {
-                "name": "android.permission.ACCESS_WIFI_STATE"
-              },
-              {
-                "name": "android.permission.ACCESS_NETWORK_STATE"
-              },
-              {
-                "name": "com.prempoddar.oaf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-              }
-            ]
-          },
-          "antiFeatures": {
-            "NonFreeDep": {
-              "en-US": "Uses Google's ML Kit (through Google Play Services) to copy text out of photos, scan documents and remove backgrounds, and the UnRAR licence to open RAR files."
-            }
-          },
-          "whatsNew": {
-            "en-US": "• A rebuilt image editor: undo, redo, hold to compare and save in one bar, with a compact tool dock that keeps the picture large.\n• Edit a picture's date, time, location and caption, or copy the date, time and location from another image or video.\n• Details are saved in JPEG, PNG and WebP copies. Invalid coordinates stop the save with a clear message.\n• A clearer save sheet with format, size limit, quality and keep original details.\n• An App website link in About.\n"
           }
         }
       }

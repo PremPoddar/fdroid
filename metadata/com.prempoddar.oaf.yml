@@ -74,6 +74,9 @@ Builds:
   - versionName: 4.0.0
     versionCode: 29
     commit: v4.0.0
+  - versionName: 5.0.0
+    versionCode: 30
+    commit: v5.0.0
 
-CurrentVersion: 4.0.0
-CurrentVersionCode: 29
+CurrentVersion: 5.0.0
+CurrentVersionCode: 30
